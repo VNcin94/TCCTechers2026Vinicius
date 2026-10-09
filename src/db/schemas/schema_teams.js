@@ -1,4 +1,4 @@
-import { integer, pgTable, varchar, date } from "drizzle-orm/pg-core";
+import { integer, pgTable, varchar, date, text } from "drizzle-orm/pg-core";
 
 export const teamsTable = pgTable("teams", {
   id_team: varchar(36).primaryKey(),
