@@ -1,7 +1,7 @@
-import { integer, pgTable, varchar, date, text } from "drizzle-orm/pg-core";
+import { integer, pgTable, varchar, date, text, uuid } from "drizzle-orm/pg-core";
 
 export const usersTable = pgTable("users", {
-  id_users: varchar(36).primaryKey(),
+  id_users: uuid().primaryKey().defaultRandom(),
   name: varchar(255).notNull(),
   password: varchar(255).notNull(),
   email: varchar(255).notNull().unique(),
