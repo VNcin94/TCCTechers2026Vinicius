@@ -4,7 +4,7 @@ import cors from 'cors'
 
 const app = express()
 
-const urlsPermitidas = ['http://localhost:3000']
+const urlsPermitidas = ['http://localhost:3000', 'https://tcctechers2026viniciusfe.vercel.app/']
 
 app.use(cors({
     origin: urlsPermitidas,
