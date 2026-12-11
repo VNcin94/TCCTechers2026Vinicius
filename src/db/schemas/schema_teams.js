@@ -6,7 +6,6 @@ export const teamsTable = pgTable("teams", {
   shield: varchar(255).notNull(),
   city: varchar(255).notNull(),
   year_foundation: integer().notNull(),
-  date_created: date().notNull(),
   history: text().notNull(),
   description: text().notNull(),
   state: varchar(255).notNull(),

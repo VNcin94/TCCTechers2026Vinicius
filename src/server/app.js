@@ -1,11 +1,19 @@
 import express from 'express'
 import bigRoutes from './routes/bigRoutes.js'
-const app = express() //instancia o express
-const port = 3000
+import cors from 'cors'
 
-//Definir rota e retorno:
+const app = express()
+
+const urlsPermitidas = ['http://localhost:3000']
+
+app.use(cors({
+    origin: urlsPermitidas,
+    methods: ['GET', 'POST', 'PUT', 'DELETE'],
+    allowedHeaders: ['Content-Type', 'Authorization']
+}))
+
 app.use(express.json())
+
 app.use('/', bigRoutes)
 
-
-app.listen(3000)
+export default app
